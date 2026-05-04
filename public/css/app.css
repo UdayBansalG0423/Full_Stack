@@ -1,0 +1,15 @@
+body {
+  font-family: Arial, sans-serif;
+}
+
+.card {
+  border-radius: 10px;
+}
+
+.recipe-card {
+  border: 1px solid #e9ecef;
+}
+
+.form-label {
+  font-weight: 600;
+}
